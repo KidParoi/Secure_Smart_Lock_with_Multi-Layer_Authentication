@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "209244285157",
+    "firebase_url": "https://smart-lock-5902-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-lock-5902",
+    "storage_bucket": "smart-lock-5902.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209244285157:android:eef7774d188ef93f01cc0c",
+        "android_client_info": {
+          "package_name": "com.emman.smart_lock_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7ZHr5JjfQdZ31eIhDPIj-9fXubA9Gvp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

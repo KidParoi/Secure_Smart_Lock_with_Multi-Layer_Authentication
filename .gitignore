@@ -1,0 +1,18 @@
+# Sensitive stuff
+.env
+firebase-service-account.json
+*.secret
+config.js
+
+# Android Studio/Arduino junk
+.gradle/
+.idea/
+build/
+/out/
+
+# VS Code junk
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
